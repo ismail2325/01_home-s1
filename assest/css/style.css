@@ -33,7 +33,7 @@ nav {
     padding-top: 40px;
 }
 .section-1 {
-    background-image: url(../image/section-1/s1-bg.png);
+    background-image: url(../image/section-1/s1-bg0.png);
     background-repeat: no-repeat;
     background-size: cover;
     height: 1320px;
@@ -127,6 +127,28 @@ nav {
     transform: rotate(45deg) translate(-6px,-6px);
 }
 
+.circle-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: 8px solid #00aaff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    left: 680px;
+    animation: zoomInOut 3s ease-in-out infinite;
+}
+
+@keyframes zoomInOut {
+  0%, 100% {
+    transform: scale(1.3);
+  }
+  50% {
+    transform: scale(1);
+  }
+}
+
 
 /* <!-- ===============navbar section ends=============== --> */
 
@@ -207,69 +229,108 @@ img.img-fluid.img-1 {
 .section-2 .s2-area {
     border-bottom: 2px solid #cccccc;
     padding-bottom: 90px;
-    /* padding-top: 55px; */
 }
 
  /* <!-- ===============feedback section starts=============== --> */
 
 .feedback {
-    height: 570px;
+    height: 290px;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
 }
 
 .top-text h2 {
     color: #30323d;
     font-size: 24px;
-    padding-top: 75px;
 }
 
-.feedback-logo {
-    padding-top: 10px;
+.icon-4 {
+    max-width: 400px;
+}
+
+.icon-1 {
+    max-width: 440px;
+}
+
+.slider{
+    height: 100px;
+    margin: auto;
+    position: relative;
+    width: 100%;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+}
+
+.slider-track{
+    display: flex;
+    width: calc(250px * 16);
+    animation: scroll 40s linear infinite;
+}
+
+@keyframes scroll{
+    0%{
+        transform: translateX(0);
+    }
+    100%{
+        transform: translateX(calc(-250px * 9));
+    }
+}
+
+.slide {
     display: flex;
     justify-content: center;
-    /* align-items: center; */
-    /* padding: 0px 60px; */
+    align-items: center;
+    padding: 0px 35px;
+    perspective: 100px;
 }
 
-.logo img {
-    /* height: auto; */
-    width: 150px;
-    /* margin: 0 auto; */
+.slider img{
+    width: 100%;
+    transition: transform 1%;
 }
 
-img.logo-1 {
-    padding-top: 10px;
+/* .slider::before,
+.slider::after{
+    background: linear-gradient(to right, rgba(255,255,255,1) 0% , rgba(255,255,255,0) 100%);
+    content: '';
+    height: 100%;
+    position: absolute;
+    width: 15%;
+    z-index: 2;
 }
 
-img.logo-4 {
-    padding-top: 16px;
+.slider::before{
+    left: 0;
+    top: 0;
 }
 
-.logo {
-    /* display: flex; */
-    /* justify-content: space-between; */
-    /* align-items: center; */
-    padding: 0px 100px;
-}
+.slider::after{
+    right: 0;
+    top: 0;
+    transform: rotateZ('100deg');
+} */
 
-.logo img {
+.slide img {
     filter: grayscale(100%);
     opacity: 0.5; 
     transition: all 0.4s ease;
 }
 
-.logo img:hover {
+.slide img:hover {
     filter: grayscale(0%);
     opacity: 1;
+    transform: translateZ(20px);
 }
 
-
 /* ===============video section starts=============== */
-.section-4{
+.section-4 {
     background-image: url(../image/section-4/s4-bg.png);
     background-position: center;
     background-repeat: no-repeat;
-    background-size:cover;
-    padding-top: 185px;
+    background-size: cover;
+    margin-top: 307px;
     height: 100%;
 }
 
@@ -279,7 +340,7 @@ img.logo-4 {
     position: absolute;
     background-image: linear-gradient(135deg, #7a34e1, #b169d5);
     z-index: 3;
-    margin-top: -315px;
+    margin-top: -165px;
 }
 
 .text-box h3 {
@@ -299,7 +360,7 @@ img.logo-4 {
 .video-content {
     position: relative;
     left: 292px;
-    margin-top: -550px;
+    margin-top: -390px;
 }
 
 .mockup {
@@ -379,7 +440,7 @@ img.logo-4 {
     color: #30323d;
     font-weight: 500;
     padding-bottom: 25px;
-    line-height: 67px;
+    line-height: 58px;
 }
 
 .markating-1 .header-btn {
@@ -424,6 +485,7 @@ img.logo-4 {
 
 .side-content h2 {
     font-size: 48px;
+    font-weight: 500;
 }
 
 .side-content p {
@@ -469,7 +531,7 @@ img.logo-4 {
     font-size: 48px;
     color: #30323d;
     padding-top: 140px;
-    font-weight: 600;
+    font-weight: 500;
 }
 
 .features .top-section p {
@@ -852,6 +914,7 @@ section.section-8 {
 .faq-textbox .bottom-text h4 {
     font-size: 18px;
     padding-bottom: 15px;
+    font-weight: bold;
 }
 
 .faq-textbox .bottom-text p {
