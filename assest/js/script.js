@@ -100,3 +100,4 @@ document.querySelectorAll('.counter').forEach(el => {
         1024: { slidesPerView: 1 }
       }
     });
+
