@@ -32,15 +32,26 @@
 
 img.img-fluid.img-1 {
     position: absolute;
-    right: -31px;
+    right: -120px;
     max-width: 100%;
-    /* left: 45px; */
-    /* overflow: hidden; */
+}
+
+.circle-icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 8px solid #00aaff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    left: 316px;
+    animation: zoomInOut 3s ease-in-out infinite;
 }
 
 .section-1 {
     background-size: contain;
-    height: 925px;
+    height: 950px;
     overflow: hidden;
 }
 
@@ -56,7 +67,7 @@ img.img-fluid.img-1 {
 }
 
 .section-1 .top-area {
-    margin-top: 185px;
+    margin-top: 200px;
 }
 
   /* <!-- ===============header section ends=============== --> */
@@ -72,6 +83,23 @@ img.img-fluid.img-1 {
     left: 279px;
 }
  /* ===============Markating-1 section starts=============== */
+
+ .markating-1 .side-content-2 h2 {
+    font-size: 43px;
+    line-height: 53px;
+}
+
+.text-box {
+    position: absolute;
+    background-image: linear-gradient(135deg, #7a34e1, #b169d5);
+    z-index: 3;
+    margin-top: -198px;
+}
+
+.text-box h3 {
+    font-size: 40px;
+}
+
 .markating-1 {
     margin-top: 150px;
     overflow: hidden;
@@ -79,19 +107,39 @@ img.img-fluid.img-1 {
 
 .side-img img {
     max-width: 100%;
-    right: 45px;
+    right: 120px;
 }
 
 .side-content {
     margin-top: 135px;
 }
 
+.markating-2 {
+    margin-top: 50px;
+}
+
+.side-content h2 {
+    font-size: 43px;
+}
+
+.side-content p {
+    padding-top: 20px;
+}
+
+
+
 
 
  /* <!-- ===============features section starts=============== --> */
 
- .top-section h2 {
-    padding-top: 100px;
+.top-section h2 {
+    padding-top: 116px;
+}
+
+.features .top-section p {
+    padding-bottom: 10px;
+    padding-top: 10px;
+    line-height: 30px;
 }
  /* <!-- ===============card section starts=============== --> */
 
@@ -101,6 +149,15 @@ img.img-fluid.img-1 {
     margin-top: -40px;
     padding-top: 175px;
     background-position: center;
+}
+
+.s7-text h4 {
+    line-height: 58px;
+}
+
+.card-section .top-section h2 {
+    padding-top: 50px;
+    padding-bottom: 50px;
 }
 
 .card-section .top-section h2 {
@@ -138,6 +195,13 @@ img.img-fluid.img-1 {
 	margin: 0px;
 }
 
+.circle-icon {
+    width: 40px;
+    height: 40px;
+    border: 7px solid #00aaff;
+    left: 380px;
+}
+
 img.img-fluid.img-1 {
 	position: absolute;
 	right: -136px;
@@ -145,10 +209,12 @@ img.img-fluid.img-1 {
 	/* left: 45px; */
 	/* overflow: hidden; */
 }
+
 .section-1 .header-body h1 {
-	font-size: 41px;
-	padding-top: 19px;
-	padding-left: 0px;
+    font-size: 40px;
+    padding-top: 19px;
+    padding-left: 0px;
+    line-height: 50px;
 }
 
 .header-btn {
@@ -157,14 +223,15 @@ img.img-fluid.img-1 {
 }
 
 .section-1 .top-area {
-	margin-top: 175px;
+    margin-top: 275px;
+}
+
+.section-1 {
+    height: 920px;
 }
 
 
  /* <!-- ===============need business section starts=============== --> */
- .section-1 {
-    height: 780px;
-}
 
 .section-2 .icon-text h3 {
 	font-size: 18px;
@@ -180,10 +247,32 @@ img.img-fluid.img-1 {
 	width: 140px;
 }
 
+.slide {
+    padding: 0px 10px;
+}
+
+.slider img {
+    width: 150px;
+}
+
 .feedback-logo {
 	padding-bottom: 655px;
 }
  /* ===============video section starts=============== */
+
+.section-4 {
+    margin-top: 100px;
+}
+
+.video-section {
+    padding-top: 260px;
+}
+
+.text-box {
+    margin-top: -100px;
+}
+
+
 .video-content {
     left: 190px;
 }
@@ -200,9 +289,6 @@ img.img-fluid.img-1 {
     padding: 39px 65px 62px 40px;
 }
 
-.text-box {
-    margin-top: -390px;
-}
  /* ===============Markating section starts=============== */
 
  .markating-1 {
@@ -210,16 +296,14 @@ img.img-fluid.img-1 {
     overflow: hidden;
 }
 
-.markating-1 .side-content-2 h2 {
-    line-height: 48px;
-}
 
 .markating-1 .side-content-2 h2 {
     font-size: 31px;
+    line-height: 40px;
 }
 
 .markating-1 {
-    margin-top: 0px;
+    margin-top: 40px;
 }
 
 .side-content h2 {
@@ -266,14 +350,20 @@ img.img-fluid.img-1 {
     padding-left: 0px;
     padding-right: 0px;
 }
- .s7-text h4 {
+
+.features {
+    height: 860px;
+}
+.s7-text h4 {
     font-size: 33px;
+    line-height: 43px;
 }
 
 .s7-text p {
     font-size: 14px;
+    padding-top: 10px;
+    line-height: 24px;
 }
-
 .counter span {
     font-size: 50px;
 }
@@ -283,6 +373,10 @@ img.img-fluid.img-1 {
     margin-top: -5px;
 }
  /* <!-- ===============card section starts=============== --> */
+
+ .section-7 {
+    height: 1110px;
+}
 
  .card-body {
     padding-bottom: 40px;
@@ -411,8 +505,13 @@ img.img-fluid.img-1 {
 @media only screen and (max-width: 768px){
   /* <!-- ===============header section starts=============== --> */
 
-  .section-1 {
-    height: 770px;
+.section-1 {
+    height: 950px;
+}
+
+.header-btn {
+    padding-top: 172px;
+    padding-left: 0px;
 }
 
 img.img-fluid.img-1 {
@@ -422,19 +521,25 @@ img.img-fluid.img-1 {
 }
 
 .section-1 .header-body h1 {
-    font-size: 41px;
+    font-size: 33px;
     padding-top: 25px;
     padding-right: 233px;
+    line-height: 43px;
+}
+
+.circle-icon {
+    left: 350px;
 }
 
 .section-1 .top-area {
-    margin-top: 190px;
+    margin-top: 245px;
 }
 
 .section-1 .icon1-text h2 {
-    font-size: 33px;
+    font-size: 30px;
     padding-left: 135px;
     padding-top: 30px;
+    line-height: 40px;
 }
 
 .section-1 .icon1-text p {
@@ -465,9 +570,16 @@ img.img-fluid.img-1 {
     width: 100px;
 }
 
-.feedback {
-    height: 330px;
+.slider img {
+    width: 120px;
 }
+
+.feedback {
+    height: 132px;
+    margin-top: 70px;
+}
+
+
  /* ===============video section starts=============== */
 
 .text-box h3 {
@@ -488,8 +600,8 @@ img.img-fluid.img-1 {
 }
 
 .text-box {
-    margin-top: -388px;
-    margin-left: -14px;
+    margin-top: -359px;
+    margin-left: -40px;
 }
 
 .section-4 {
@@ -497,9 +609,17 @@ img.img-fluid.img-1 {
 }
 
 .video-section {
+    padding-top: 1px;
+}
+
+.video-section {
     margin-bottom: -180px;
 }
  /* ===============Markating section starts=============== */
+
+.markating-1 {
+    margin-top: 130px;
+}
 
  .side-content-2 {
     text-align: center;
@@ -519,17 +639,37 @@ img.img-fluid.img-1 {
 
 .markating-2 .header-btn {
     text-align: center;
+    padding-left: 0px;
+}
+
+.top-section h2 {
+    padding-top: 80px;
 }
  /* <!-- ===============features section starts=============== --> */
 
 .features {
-    height: 1550px;
+    height: 1320px;
 }
 
- .features .top-section p {
+.features .top-section p {
     font-size: 16px;
-    padding-top: 20px;
-    line-height: 35px;
+    padding-top: 10px;
+    line-height: 26px;
+}
+
+.features .text-area p {
+    font-size: 20px;
+    line-height: 30px;
+}
+
+.work-data {
+    text-align: center;
+    margin-top: 0px;
+    padding: 55px 35px 45px 35px;
+}
+
+.features .text-area h3 {
+    font-size: 40px;
 }
 
 .s7-text {
@@ -539,12 +679,19 @@ img.img-fluid.img-1 {
 
 .s7-text h4 {
     font-size: 48px;
+    line-height: 58px;
 }
 
 .s7-text p {
     font-size: 17px;
+    line-height: 27px;
+    padding-top: 20px;
 }
  /* <!-- ===============card section starts=============== --> */
+
+.card-section .top-section h2 {
+    padding-bottom: 40px;
+}
 
  .section-7 {
     height: 100%;
@@ -588,6 +735,15 @@ section.section-8 {
     height: 610px;
 }
 /* <!-- <!===============footer section  starts here===============> --> */
+.s3-container {
+    padding-left: 80px;
+    padding-right: 0px;
+}
+
+
+hr {
+    margin-top: 30px;
+}
 
 }
 
@@ -606,16 +762,6 @@ section.section-8 {
     right: -32px;
     max-width: 55%;
 }
- /* <!-- ===============need business section starts=============== --> */
- /* <!-- ===============feedback section starts=============== --> */
- /* ===============video section starts=============== */
- /* ===============Markating section starts=============== */
- /* <!-- ===============features section starts=============== --> */
- /* <!-- ===============card section starts=============== --> */
- /* <!-- ===============swiper section starts=============== --> */
- /* <!-- <!===============faq section starts===============> --> */
-/* <!-- <!===============get app section starts===============> --> */
-/* <!-- <!===============footer section  starts here===============> --> */
 
 .s3-container {
     padding-left: 50px;
@@ -623,9 +769,55 @@ section.section-8 {
 }
 }
 
+
+
+
+
+
+
+
 /*
 ################
                start media screen and (max-width:600px) 
+################
+*/
+@media only screen and (max-width: 600px){
+
+/* <!-- ===============need business section starts=============== --> */
+ .section-1 .top-area {
+    margin-top: 210px;
+}
+
+
+/* ===============Markating section starts=============== */
+
+.markating-2 .side-content {
+    text-align: center;
+    padding-top: 30px;
+}
+ /* <!-- ===============features section starts=============== --> */
+ .features .top-section p {
+    margin-bottom: 50px;
+}
+ 
+ /* <!-- ===============card section starts=============== --> */
+ .s7-text {
+    padding-top: 30px;
+}
+ 
+ /* <!-- <!===============faq section starts===============> --> */
+.faq-section {
+    height: 100%;
+    margin-bottom: 100px;
+}
+
+
+
+}
+
+/*
+################
+               start media screen and (max-width:500px) 
 ################
 */
 @media only screen and (max-width: 500px){

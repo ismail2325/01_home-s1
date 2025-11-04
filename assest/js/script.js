@@ -101,3 +101,22 @@ document.querySelectorAll('.counter').forEach(el => {
       }
     });
 
+
+
+
+
+
+// Scroll animation effect starts
+
+      const texts = document.querySelectorAll(".animate-text");
+
+  window.addEventListener("scroll", () => {
+    texts.forEach(text => {
+      const rect = text.getBoundingClientRect();
+      if (rect.top < window.innerHeight - 100) {
+        text.classList.add("show");
+      }
+    });
+  });
+
+  // Scroll animation effect ends

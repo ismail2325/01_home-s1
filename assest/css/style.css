@@ -37,7 +37,9 @@ nav {
     background-repeat: no-repeat;
     background-size: cover;
     height: 1320px;
+    overflow: hidden;
 }
+
 .section-1 .logo a{
     font-size: 36px;
     color: #fff;
@@ -1120,7 +1122,17 @@ hr {
 
 
 
+.animate-text {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 2s ease;
+}
 
+/* যখন স্ক্রলে দৃশ্যমান হবে */
+.animate-text.show {
+  opacity: 1;
+  transform: translateY(0);
+}
 
 
 
