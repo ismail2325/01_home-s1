@@ -801,6 +801,7 @@ hr {
 }
  
  /* <!-- ===============card section starts=============== --> */
+ 
  .s7-text {
     padding-top: 30px;
 }
@@ -810,6 +811,17 @@ hr {
     height: 100%;
     margin-bottom: 100px;
 }
+
+
+
+}
+
+/*
+################
+               start media screen and (max-width:575px) 
+################
+*/
+@media only screen and (max-width: 575px){
 
 
 
@@ -885,7 +897,7 @@ img.img-fluid.img-1 {
 }
 
 .features {
-    height: 1273px;
+    height: 1440px;
 }
  /* <!-- ===============card section starts=============== --> */
  /* <!-- ===============swiper section starts=============== --> */

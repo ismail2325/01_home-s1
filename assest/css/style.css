@@ -634,7 +634,7 @@ h5.title {
  /* <!-- ===============card section starts=============== --> */
 
 
-.card-section .top-section h2 {
+/* .card-section .top-section h2 {
     font-size: 48px;
     padding-top: 120px;
     font-weight: 600;
@@ -753,8 +753,116 @@ h5.title {
     margin-bottom: 180px;
     box-shadow: 0px 0px 73px 0px rgba(0, 0, 0, 0.09);
     border: none;
+} */
+
+
+.pricing-section {
+    text-align: center;
+    padding: 80px 0;
 }
 
+.pricing-section h2 {
+    font-size: 48px;
+    padding-bottom: 35px;
+}   
+
+.toggle-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.toggle-btn .button-1 {
+    border: none;
+    outline: none;
+    padding: 18px 31px;
+    cursor: pointer;
+    color: #555;
+    font-weight: 600;
+    transition: 0.3s;
+    border-radius: 30px 0px 0px 30px;
+    background-color: #fff;
+}
+
+.toggle-btn .button-2 {
+    border: none;
+    outline: none;
+    padding: 18px 31px;
+    cursor: pointer;
+    background: #fff;
+    color: #555;
+    font-weight: 600;
+    transition: 0.3s;
+    border-radius: 0px 30px 30px 0px;
+}
+
+.toggle-btn button.active {
+    background: #ff8a73;
+    color: #fff;
+}
+
+.pricing-cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+.pricing-cards h2 {
+    font-weight: 500;
+}
+
+.pricing-cards .card .btn-2 {
+    background-image: linear-gradient(135deg, #7832e2, #b36bd5);
+    transition:  all 0.6s ease-in-out;
+}
+
+.pricing-cards .card .btn-2:hover {
+    background-image: linear-gradient(135deg,#b36bd5, #7832e2);
+}
+
+.card {
+    border: none;
+    box-shadow: 0px 0px 73px 0px rgba(0, 0, 0, 0.09);
+    width: 300px;
+    margin: 15px;
+    padding: 30px 20px;
+    transition: 0.3s;
+}
+
+/* .card:hover {
+  transform: translateY(-5px);
+} */
+
+
+.price {
+  font-size: 40px;
+  font-weight: 700;
+  color: #333;
+}
+
+small, .small {
+    font-size: 30px;
+    font-weight: 400;
+    color: #b2b3b8;
+}
+
+.pricing-cards p {
+    margin-top: 0;
+    margin-bottom: 1rem;
+    color: #aaabb0;
+}
+
+.btn-primary {
+  border: none;
+  background-color: #5580ff;
+  border-radius: 25px;
+  padding: 10px 25px;
+  transition: all 0.5s ease;
+}
+
+.btn-primary:hover {
+  background: #ff8a73;
+}
  /* <!-- ===============card section ends=============== --> */
 
  /* <!-- ===============swiper section starts=============== --> */
@@ -1119,6 +1227,7 @@ hr {
     transform: scale(1);
   }
 }
+
 
 
 

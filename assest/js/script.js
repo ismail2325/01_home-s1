@@ -101,8 +101,31 @@ document.querySelectorAll('.counter').forEach(el => {
       }
     });
 
+// card and price section starts here
+const monthlyBtn = document.getElementById("monthly");
+    const yearlyBtn = document.getElementById("yearly");
 
+    const prices = [
+      { id: "price1", monthly: 20, yearly: 200 },
+      { id: "price2", monthly: 50, yearly: 500 },
+      { id: "price3", monthly: 100, yearly: 1000 }
+    ];
 
+    yearlyBtn.addEventListener("click", () => {
+      yearlyBtn.classList.add("active");
+      monthlyBtn.classList.remove("active");
+      prices.forEach(item => {
+        document.getElementById(item.id).innerHTML = `$${item.yearly}<span class="small">/y</span>`;
+      });
+    });
+
+    monthlyBtn.addEventListener("click", () => {
+      monthlyBtn.classList.add("active");
+      yearlyBtn.classList.remove("active");
+      prices.forEach(item => {
+        document.getElementById(item.id).innerHTML = `$${item.monthly}<span class="small">/m</span>`;
+      });
+    });
 
 
 
