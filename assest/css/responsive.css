@@ -143,6 +143,12 @@ img.img-fluid.img-1 {
 }
  /* <!-- ===============card section starts=============== --> */
 
+
+.card {
+    width: 260px;
+}
+
+
 .section-7 {
     background-size: cover;
     height: 1145px;
@@ -374,21 +380,27 @@ img.img-fluid.img-1 {
 }
  /* <!-- ===============card section starts=============== --> */
 
+.card {
+    width: 200px;
+}
+
  .section-7 {
     height: 1110px;
 }
 
- .card-body {
-    padding-bottom: 40px;
+.pricing-cards p {
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: #aaabb0;
 }
 
-.card-title {
-    padding-top: 20px;
+.pricing-section h2 {
+    font-size: 48px;
+    padding-bottom: 15px;
 }
 
-.card-body h3 {
-    font-size: 45px;
-    padding-bottom: 10px;
+button.btn-primary {
+    margin-top: 15px;
 }
 
 .card-body li {
@@ -818,10 +830,76 @@ hr {
 
 /*
 ################
-               start media screen and (max-width:575px) 
+               start media screen and (max-width:576px) 
 ################
 */
-@media only screen and (max-width: 575px){
+@media only screen and (max-width: 576px){
+
+    /* <!-- ===============header section starts=============== --> */
+
+.section-1 .header-body h1 {
+    font-size: 48px;
+    padding-top: 25px;
+    padding-right: 233px;
+    line-height: 58px;
+}
+
+img.img-fluid.img-1 {
+    right: 0px;
+    max-width: 50%;
+}
+
+.header-btn {
+    padding-top: 130px;
+    padding-left: 20px;
+}
+
+.section-1 .top-area {
+    margin-top: 210px;
+}
+
+ /* <!-- ===============xipper-landing section starts=============== --> */
+ /* <!-- ===============markating section starts=============== --> */
+ /* ===============video section starts=============== */
+ /* ===============Work shedule section starts=============== */
+
+ .work-data {
+    margin: 0px 30px;
+}
+
+.features {
+    height: 1420px;
+}
+ /* <!-- ===============card section starts=============== --> */
+
+ .card {
+    width: 360px;
+}
+  /* <!-- ===============faq section starts=============== --> */
+
+  .faq-textbox .bottom-text h4 {
+    padding-bottom: 2px;
+}
+
+.faq-textbox .bottom-text p {
+    font-size: 16px;
+}
+
+.faq-textbox .bottom-text {
+    padding: 0px 26px 20px 26px;
+}
+
+.faq-textbox .bottom-text h4 {
+    padding-bottom: 2px;
+    font-size: 25px;
+}
+ /* <!-- ===============get app section starts=============== --> */
+
+ .get-app {
+    height: 625px;
+}
+ /* <!-- <!===============footer section  starts here===============> --> */
+/* <!-- <!===============footer section  starts here===============> --> */
 
 
 
@@ -858,6 +936,11 @@ hr {
 img.img-fluid.img-1 {
     padding-top: 20px;
 }
+
+.section-1 .icon1-text p {
+    font-size: 15px;
+    padding-top: 10px;
+}
  /* <!-- ===============need business section starts=============== --> */
  /* <!-- ===============feedback section starts=============== --> */
 
@@ -876,7 +959,8 @@ img.img-fluid.img-1 {
 }
 
 .text-box {
-    max-width: 190px;
+    margin-top: -359px;
+    margin-left: -15px;
 }
  /* ===============Markating section starts=============== */
 
@@ -892,6 +976,11 @@ img.img-fluid.img-1 {
     line-height: 30px;
 }
 
+.features .text-area p {
+    font-size: 17px;
+    line-height: 30px;
+}
+
  .work-data {
     margin: 0px 30px;
 }
@@ -901,6 +990,11 @@ img.img-fluid.img-1 {
 }
  /* <!-- ===============card section starts=============== --> */
  /* <!-- ===============swiper section starts=============== --> */
+
+section.section-8 {
+    margin-top: -115px;
+    height: 620px;
+}
 
  .swiper-slide .testimonial-text h2 {
     font-size: 17px;
@@ -930,6 +1024,17 @@ img.img-fluid.img-1 {
     padding: 0px 0px 20px 40px;
 }
 /* <!-- <!===============get app section starts===============> --> */
+
+.get-app {
+    height: 590px;
+}
+
+.top-area p {
+    color: #fff;
+    font-size: 19px;
+    padding-top: 15px;
+    padding-bottom: 20px;
+}
 /* <!-- <!===============footer section  starts here===============> --> */
 
 }
@@ -944,15 +1049,25 @@ img.img-fluid.img-1 {
 @media (max-width:481px){
  /* <!-- ===============header section starts=============== --> */
 
- .section-1 .header-body h1 {
+.section-1 .header-body h1 {
     font-size: 33px;
+    line-height: 43px;
 }
 
 .section-1 .icon1-text h2 {
     font-size: 29px;
 }
+
+.section-1 .top-area {
+    margin-top: 170px;
+}
  /* <!-- ===============need business section starts=============== --> */
+ .section-1 {
+    height: 900px;
+}
+ 
  /* <!-- ===============feedback section starts=============== --> */
+
 
  .logo {
     padding: 0px 2px;
@@ -965,7 +1080,16 @@ img.img-fluid.img-1 {
  /* ===============video section starts=============== */
 
 .section-4 {
-    padding-top: 480px;
+    padding-top: 330px;
+}
+
+.video-content {
+    left: 110px;
+    max-width: 330px;
+}
+
+.text-box {
+    max-width: 200px;
 }
  /* ===============Markating section starts=============== */
  /* <!-- ===============features section starts=============== --> */
@@ -993,9 +1117,12 @@ img.img-fluid.img-1 {
 }
 
 .get-app {
-    height: 577px;
+    height: 580px;
 }
 /* <!-- <!===============footer section  starts here===============> --> */
+.footer-comment {
+    font-size: 11px;
+}
 
 }
 
