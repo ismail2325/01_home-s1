@@ -1147,6 +1147,8 @@ img.img-fluid.img-1 {
 }
 
 .header-btn {
+    padding-top: 50px;
+    padding-left: 20px;
     text-align: center;
 }
 
@@ -1159,10 +1161,11 @@ img.img-fluid.img-1 {
     font-size: 22px;
     padding-left: 110px;
     padding-top: 30px;
+    line-height: 32px;
 }
 
 .section-1 .top-area {
-    margin-top: 200px;
+    margin-top: 260px;
 }
 
 .section-1 .icon1-text p {
@@ -1186,8 +1189,8 @@ img.img-fluid.img-1 {
  /* <!-- ===============feedback section starts=============== --> */
  /* ===============video section starts=============== */
 
- .section-4 {
-    padding-top: 432px;
+.section-4 {
+    padding-top: 340px;
 }
 
 .video-content {
@@ -1199,7 +1202,11 @@ img.img-fluid.img-1 {
     margin-left: -16px;
 }
  /* ===============Markating section starts=============== */
-
+.markating-1 .side-content-2 h2 {
+    font-size: 31px;
+    line-height: 40px;
+    padding-top: 130px;
+}
  .markating-1 {
     margin-top: 50px;
 }
@@ -1255,6 +1262,9 @@ section.section-8 {
     margin-bottom: 100px;
 }
 /* <!-- <!===============get app section starts===============> --> */
+.get-app {
+    height: 530px;
+}
 
 .top-area p {
     font-size: 15px;
@@ -1280,11 +1290,11 @@ section.section-8 {
 
 /*
 ################
-               start media screen and (max-width:360px) 
+               start media screen and (max-width:361px) 
 ################
 */
  
-@media (max-width:360px){
+@media (max-width:361px){
  /* <!-- ===============header section starts=============== --> */
 
  .section-1 {
@@ -1310,9 +1320,10 @@ img.img-fluid.img-1 {
 }
 
 .section-1 .icon1-text h2 {
-    font-size: 21px;
-    padding-left: 90px;
+    font-size: 20px;
+    padding-left: 95px;
     padding-top: 30px;
+    line-height: 29px;
 }
 
 .section-1 .icon-1 img {
@@ -1320,7 +1331,7 @@ img.img-fluid.img-1 {
 }
 
 .section-1 .top-area {
-    margin-top: 220px;
+    margin-top: 260px;
 }
 
 .section-1 .icon1-text p {
@@ -1393,6 +1404,10 @@ img.img-fluid.img-1 {
 }
  /* <!-- ===============features section starts=============== --> */
 
+ .features {
+    height: 1530px;
+}
+
  .top-section h2 {
     padding-top: 70px;
 }
@@ -1402,7 +1417,8 @@ img.img-fluid.img-1 {
 }
 
 .features .top-section p {
-    line-height: 30px;
+    line-height: 20px;
+    font-size: 10px;
 }
 
 .work-data {
@@ -1423,6 +1439,12 @@ img.img-fluid.img-1 {
     padding-top: 70px;
     padding-bottom: 50px;
 }
+
+.pricing-section h2 {
+    font-size: 39px;
+    padding-bottom: 15px;
+}
+
  /* <!-- ===============swiper section starts=============== --> */
 element.style {
     width: 100%;
@@ -1514,7 +1536,7 @@ section.section-8 {
 }
 
 .get-app {
-    height: 445px;
+    height: 465px;
 }
 
 
@@ -1539,10 +1561,10 @@ section.section-8 {
 
 /*
 ################
-               start media screen and (max-width:320px) 
+               start media screen and (max-width:322px) 
 ################
 */
-@media screen and (max-width:321px){
+@media screen and (max-width:322px){
  /* <!-- ===============header section starts=============== --> */
 
  img.img-fluid.img-1 {
@@ -1550,13 +1572,15 @@ section.section-8 {
 }
 
 .section-1 .header-body h1 {
-    font-size: 44px;
-    padding-top: 30px;
-
+    font-size: 40px;
+    padding-top: 25px;
+    padding-right: 0px;
+    text-align: center;
+    line-height: 50px;
 }
 
 .section-1 {
-    height: 700px;
+    height: 680px;
 }
 
 .section-1 .top-area {
@@ -1569,7 +1593,9 @@ section.section-8 {
 
 .section-1 .icon1-text p {
     font-size: 9px;
+    padding-top: 15px;
 }
+
  /* <!-- ===============need business section starts=============== --> */
 
  .section-2 .icon-text h3 {
@@ -1577,6 +1603,10 @@ section.section-8 {
 }
  /* <!-- ===============feedback section starts=============== --> */
 
+ .feedback {
+    height: 170px;
+    margin-top: 11px;
+}
  .top-text h2 {
     font-size: 23px;
     padding-top: 50px;
@@ -1606,6 +1636,11 @@ section.section-8 {
 .side-content h2 {
     font-size: 29px;
 }
+
+.side-content p {
+    font-size: 11px;
+    padding-top: 20px;
+}
  
  /* <!-- ===============features section starts=============== --> */
 
@@ -1617,10 +1652,17 @@ section.section-8 {
     padding-top: 50px;
 }
 
-.features .top-section p {
-    font-size: 17px;
-    padding-top: 6px;
-    line-height: 19px;
+.features {
+    height: 1390px;
+}
+
+.features .text-area h3 {
+    font-size: 32px;
+}
+
+.features .text-area p {
+    font-size: 14px;
+    line-height: 24px;
 }
  /* <!-- ===============card section starts=============== --> */
 
