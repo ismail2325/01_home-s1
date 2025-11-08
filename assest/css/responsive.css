@@ -3,7 +3,11 @@
                start media screen and (max-width:1400px) 
 ################
 */
-@media screen and (max-width:1400px){
+@media screen and (max-width:1441px){
+
+.circle-icon {
+    left: 444px;
+}
 
     img.img-fluid.img-1 {
     position: absolute;
@@ -13,9 +17,10 @@
 
 
 .get-app {
-    height: 859px;
+    height: 855px;
     background-size: cover;
 }
+
 }
 
 
@@ -70,9 +75,9 @@ img.img-fluid.img-1 {
     margin-top: 200px;
 }
 
-  /* <!-- ===============header section ends=============== --> */
+/* <!-- ===============header section ends=============== --> */
 
-   /* <!-- ===============need business section starts=============== --> */
+/* <!-- ===============need business section starts=============== --> */
 
   .section-2 .s2-area {
     padding-bottom: 35px;
@@ -126,11 +131,8 @@ img.img-fluid.img-1 {
     padding-top: 20px;
 }
 
-
-
-
-
  /* <!-- ===============features section starts=============== --> */
+
 
 .top-section h2 {
     padding-top: 116px;
@@ -141,8 +143,8 @@ img.img-fluid.img-1 {
     padding-top: 10px;
     line-height: 30px;
 }
- /* <!-- ===============card section starts=============== --> */
 
+ /* <!-- ===============card section starts=============== --> */
 
 .card {
     width: 260px;
@@ -212,8 +214,6 @@ img.img-fluid.img-1 {
 	position: absolute;
 	right: -136px;
 	max-width: 126%;
-	/* left: 45px; */
-	/* overflow: hidden; */
 }
 
 .section-1 .header-body h1 {
@@ -348,6 +348,7 @@ img.img-fluid.img-1 {
     padding-left: 0px;
     padding-right: 0px;
 }
+
  /* <!-- ===============features section starts=============== --> */
 
  .features .text-area p {
@@ -378,6 +379,7 @@ img.img-fluid.img-1 {
     font-size: 14px;
     margin-top: -5px;
 }
+
  /* <!-- ===============card section starts=============== --> */
 
 .card {
@@ -409,7 +411,6 @@ button.btn-primary {
 }
 
 
-
  /* <!-- ===============swiper section starts=============== --> */
 
  .section-8 .swiper-slide {
@@ -430,6 +431,7 @@ button.btn-primary {
     text-align: center;
     margin-top: -90px;
 }
+
  /* <!-- <!===============faq section starts===============> --> */
 
  section.section-8 {
@@ -453,6 +455,9 @@ button.btn-primary {
 /* <!-- <!===============footer section  starts here===============> --> */
 
 }
+
+
+
 
 /*
 ################
@@ -574,6 +579,7 @@ img.img-fluid.img-1 {
 
 
  /* <!-- ===============feedback section starts=============== --> */
+
  .logo {
     padding: 0px 2px;
 }
@@ -627,6 +633,7 @@ img.img-fluid.img-1 {
 .video-section {
     margin-bottom: -180px;
 }
+
  /* ===============Markating section starts=============== */
 
 .markating-1 {
@@ -657,6 +664,7 @@ img.img-fluid.img-1 {
 .top-section h2 {
     padding-top: 80px;
 }
+
  /* <!-- ===============features section starts=============== --> */
 
 .features {
@@ -699,6 +707,7 @@ img.img-fluid.img-1 {
     line-height: 27px;
     padding-top: 20px;
 }
+
  /* <!-- ===============card section starts=============== --> */
 
 .card-section .top-section h2 {
@@ -713,6 +722,7 @@ img.img-fluid.img-1 {
     max-width: 350px;
     margin: 20px auto;
 }
+
  /* <!-- ===============swiper section starts=============== --> */
 
 section.section-8 {
@@ -736,7 +746,9 @@ section.section-8 {
 .swiper-horizontal>.swiper-pagination-bullets, .swiper-pagination-bullets.swiper-pagination-horizontal, .swiper-pagination-custom, .swiper-pagination-fraction {
     bottom: var(--swiper-pagination-bottom,100px);
 }
+
  /* <!-- <!===============faq section starts===============> --> */
+
 /* <!-- <!===============get app section starts===============> --> */
 
 .top-area h2 {
@@ -746,7 +758,9 @@ section.section-8 {
 .get-app {
     height: 610px;
 }
+
 /* <!-- <!===============footer section  starts here===============> --> */
+
 .s3-container {
     padding-left: 80px;
     padding-right: 0px;
@@ -781,13 +795,6 @@ hr {
 }
 }
 
-
-
-
-
-
-
-
 /*
 ################
                start media screen and (max-width:600px) 
@@ -808,6 +815,7 @@ hr {
     padding-top: 30px;
 }
  /* <!-- ===============features section starts=============== --> */
+
  .features .top-section p {
     margin-bottom: 50px;
 }
@@ -819,11 +827,11 @@ hr {
 }
  
  /* <!-- <!===============faq section starts===============> --> */
+
 .faq-section {
     height: 100%;
     margin-bottom: 100px;
 }
-
 
 
 }
@@ -919,6 +927,10 @@ img.img-fluid.img-1 {
     padding-top: 50px;
 }
 
+.circle-icon {
+    left: 228px;
+}
+
 .section-1 .icon-1 img {
     max-width: 90px;
 }
@@ -942,11 +954,13 @@ img.img-fluid.img-1 {
     padding-top: 10px;
 }
  /* <!-- ===============need business section starts=============== --> */
+
  /* <!-- ===============feedback section starts=============== --> */
 
  .logo img {
     width: 96px;
 }
+
  /* ===============video section starts=============== */
 
  .video-content {
@@ -962,12 +976,14 @@ img.img-fluid.img-1 {
     margin-top: -359px;
     margin-left: -15px;
 }
+
  /* ===============Markating section starts=============== */
 
  .side-img img {
     right: 14px;
     max-width: 300px;
 }
+
  /* <!-- ===============features section starts=============== --> */
 
  .features .top-section p {
@@ -988,7 +1004,9 @@ img.img-fluid.img-1 {
 .features {
     height: 1440px;
 }
+
  /* <!-- ===============card section starts=============== --> */
+ 
  /* <!-- ===============swiper section starts=============== --> */
 
 section.section-8 {
@@ -1042,7 +1060,7 @@ section.section-8 {
 
 /*
 ################
-               start media screen and (max-width:480px) 
+               start media screen and (max-width:481px) 
 ################
 */
  
@@ -1061,7 +1079,9 @@ section.section-8 {
 .section-1 .top-area {
     margin-top: 170px;
 }
+
  /* <!-- ===============need business section starts=============== --> */
+
  .section-1 {
     height: 900px;
 }
@@ -1077,6 +1097,7 @@ section.section-8 {
 .logo img {
     width: 150px;
 }
+
  /* ===============video section starts=============== */
 
 .section-4 {
@@ -1091,6 +1112,7 @@ section.section-8 {
 .text-box {
     max-width: 200px;
 }
+
  /* ===============Markating section starts=============== */
  /* <!-- ===============features section starts=============== --> */
  /* <!-- ===============card section starts=============== --> */
@@ -1105,6 +1127,7 @@ section.section-8 {
 .faq-section {
     margin-bottom: 90px;
 }
+
 /* <!-- <!===============get app section starts===============> --> */
 
 .top-area p {
@@ -1119,7 +1142,9 @@ section.section-8 {
 .get-app {
     height: 580px;
 }
+
 /* <!-- <!===============footer section  starts here===============> --> */
+
 .footer-comment {
     font-size: 11px;
 }
@@ -1135,11 +1160,17 @@ section.section-8 {
 @media (max-width:400px){
 
  /* <!-- ===============header section starts=============== --> */
+
  .section-1 .header-body h1 {
     font-size: 41px;
     padding-top: 20px;
     padding-right: 0px;
     text-align: center;
+}
+
+.circle-icon {
+    left: 228px;
+    top: 74px;
 }
 
 img.img-fluid.img-1 {
@@ -1172,6 +1203,7 @@ img.img-fluid.img-1 {
     font-size: 12px;
     padding-top: 20px;
 }
+
  /* <!-- ===============need business section starts=============== --> */
 
  .section-2 .icon-text h3 {
@@ -1187,6 +1219,7 @@ img.img-fluid.img-1 {
 }
 
  /* <!-- ===============feedback section starts=============== --> */
+
  /* ===============video section starts=============== */
 
 .section-4 {
@@ -1201,7 +1234,9 @@ img.img-fluid.img-1 {
     margin-top: -230px;
     margin-left: -16px;
 }
+
  /* ===============Markating section starts=============== */
+
 .markating-1 .side-content-2 h2 {
     font-size: 31px;
     line-height: 40px;
@@ -1210,6 +1245,7 @@ img.img-fluid.img-1 {
  .markating-1 {
     margin-top: 50px;
 }
+
  /* <!-- ===============features section starts=============== --> */
 
  .features .top-section p {
@@ -1221,11 +1257,13 @@ img.img-fluid.img-1 {
 .logo img {
     width: 110px;
 }
+
  /* <!-- ===============card section starts=============== --> */
 
  .s7-text h4 {
     font-size: 45px;
 }
+
  /* <!-- ===============swiper section starts=============== --> */
 
 .swiper-slide  p {
@@ -1261,7 +1299,9 @@ section.section-8 {
 .faq-section {
     margin-bottom: 100px;
 }
+
 /* <!-- <!===============get app section starts===============> --> */
+
 .get-app {
     height: 530px;
 }
@@ -1283,6 +1323,7 @@ section.section-8 {
 .get-app {
     height: 525px;
 }
+
 /* <!-- <!===============footer section  starts here===============> --> */
 
 
@@ -1295,11 +1336,13 @@ section.section-8 {
 */
  
 @media (max-width:361px){
+
  /* <!-- ===============header section starts=============== --> */
 
  .section-1 {
     height: 873px;
 }
+
  .section-1 .header-body h1 {
     font-size: 46px;
     padding-top: 25px;
@@ -1385,6 +1428,7 @@ img.img-fluid.img-1 {
 .text-box h3 {
     font-size: 14px;
 }
+
  /* ===============Markating section starts=============== */
 
  .side-img img {
@@ -1402,6 +1446,7 @@ img.img-fluid.img-1 {
 .markating-2 .header-btn {
     padding-left: 0px;
 }
+
  /* <!-- ===============features section starts=============== --> */
 
  .features {
@@ -1432,6 +1477,7 @@ img.img-fluid.img-1 {
 .s7-text p {
     font-size: 14px;
 }
+
  /* <!-- ===============card section starts=============== --> */
 
 .card-section .top-section h2 {
@@ -1446,10 +1492,12 @@ img.img-fluid.img-1 {
 }
 
  /* <!-- ===============swiper section starts=============== --> */
+
 element.style {
     width: 100%;
     margin-right: 30px;
 }
+
 .swiper-slide  p {
     font-size: 17px;
     margin-bottom: 2px;
@@ -1507,6 +1555,7 @@ section.section-8 {
 .faq-textbox .bottom-text {
     padding: 0px 0px 20px 20px;
 }
+
 /* <!-- <!===============get app section starts===============> --> */
 
 .top-area h2 {
@@ -1541,9 +1590,11 @@ section.section-8 {
 
 
 /* <!-- <!===============footer section  starts here===============> --> */
+
 .top-aria p {
     font-size: 14px;
 }
+
 .s3-container {
     padding-left: 10px;
     padding-right: 10px;
@@ -1555,16 +1606,15 @@ section.section-8 {
 }
 
 
-
-
 }
 
 /*
 ################
-               start media screen and (max-width:322px) 
+               start media screen and (max-width:323px) 
 ################
 */
-@media screen and (max-width:322px){
+@media screen and (max-width:323px){
+
  /* <!-- ===============header section starts=============== --> */
 
  img.img-fluid.img-1 {
@@ -1572,11 +1622,10 @@ section.section-8 {
 }
 
 .section-1 .header-body h1 {
-    font-size: 40px;
+    font-size: 43px;
     padding-top: 25px;
     padding-right: 0px;
     text-align: center;
-    line-height: 50px;
 }
 
 .section-1 {
@@ -1632,7 +1681,9 @@ section.section-8 {
 .video-section {
     margin-bottom: -270px;
 }
+
  /* ===============Markating section starts=============== */
+
 .side-content h2 {
     font-size: 29px;
 }
@@ -1653,7 +1704,7 @@ section.section-8 {
 }
 
 .features {
-    height: 1390px;
+    height: 1360px;
 }
 
 .features .text-area h3 {
@@ -1664,11 +1715,22 @@ section.section-8 {
     font-size: 14px;
     line-height: 24px;
 }
+
+.features .top-section p {
+    line-height: 18px;
+    font-size: 8px;
+}
+
  /* <!-- ===============card section starts=============== --> */
 
- .s7-text h4 {
+.s7-text h4 {
     font-size: 35px;
-    padding-top: 20px;
+    padding-top: 0px;
+    line-height: 45px;
+}
+
+.s7-text {
+    padding-top: 0px;
 }
 
 .card-section .top-section h2 {
@@ -1676,6 +1738,12 @@ section.section-8 {
     padding-top: 40px;
     padding-bottom: 40px;
 }
+
+.pricing-section h2 {
+    font-size: 35px;
+    padding-bottom: 20px;
+}
+
  /* <!-- ===============swiper section starts=============== --> */
 
  .swiper-slide  p {
@@ -1686,11 +1754,13 @@ section.section-8 {
 section.section-8 {
     height: 470px;
 }
+
  /* <!-- <!===============faq section starts===============> --> */
 
  .faq-textbox .top-text p {
     font-size: 12px;
 }
+
 /* <!-- <!===============get app section starts===============> --> */
 
 .top-area h2 {
@@ -1703,19 +1773,12 @@ section.section-8 {
 }
 
 .get-app {
-    height: 397px;
+    height: 415px;
 }
+
 /* <!-- <!===============footer section  starts here===============> --> */
 
 }
-
-
-
-
-
-
-
-
 
 
  /* <!-- ===============header section starts=============== --> */
